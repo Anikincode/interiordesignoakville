@@ -145,7 +145,7 @@ a.svc{text-decoration:none;color:inherit}
 .f-cols h2{font:400 .78rem var(--serif);letter-spacing:.2em;text-transform:uppercase;color:var(--accent);margin-bottom:.8rem}
 .f-cols ul{list-style:none;padding:0;display:grid;gap:.45rem;font-size:.9rem}
 .f-cols a{text-decoration:none}.f-cols a:hover{text-decoration:underline}
-.f-sub{color:var(--muted);font-size:.9rem;margin-top:.6rem}
+.f-sub{color:var(--muted);font-size:.9rem;margin-top:.6rem;font-style:normal}
 @media (max-width:980px){.f-cols{grid-template-columns:1fr 1fr}}
 @media (max-width:520px){.f-cols{grid-template-columns:1fr}}
 .f-name{font-size:clamp(1.6rem,3vw,2.4rem)!important}
